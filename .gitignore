@@ -38,6 +38,11 @@ Thumbs.db
 *api_key*
 *API_KEY*
 
+# Download scripts with API tokens
+download_legal_docs.py
+download_legal_docs_multi_token.py
+ikapi.py
+
 # Large Data Files
 data/
 processed_chunks.json
